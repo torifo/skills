@@ -71,6 +71,23 @@ cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 | [skills-mypy-fix](https://github.com/torifo/skills-mypy-fix) | Fixes mypy/pyright type errors at root cause, preferring narrow types over Any |
 | [skills-react-state-review](https://github.com/torifo/skills-react-state-review) | Reviews React state design for derived state, mutation bugs, and missing keys |
 
+**Documents & Visualization**
+
+| Skill | Description |
+|-------|-------------|
+| [skills-visual-report](https://github.com/torifo/skills-visual-report) | One-page Japanese HTML reports with mandatory 5-family diagram triage and bundled renderers, PDF-safe |
+| [skills-graph-figure](https://github.com/torifo/skills-graph-figure) | Knowledge-graph figures in three tiers — full analysis, bundled renderer, or hand-authored SVG |
+| [skills-ja-lint](https://github.com/torifo/skills-ja-lint) | Japanese HTML linter — CJK whitespace gaps, unsafe CSS, translation-ese, with growable fixtures |
+| [skills-html-single-page-pdf](https://github.com/torifo/skills-html-single-page-pdf) | Local HTML → one continuous-page vector PDF without Chrome printToPDF pitfalls |
+
+**Session & Specs**
+
+| Skill | Description |
+|-------|-------------|
+| [skills-context-continuity](https://github.com/torifo/skills-context-continuity) | Context snapshot, clear, and hook-driven auto-restore for seamless session continuity |
+| [skills-sdd](https://github.com/torifo/skills-sdd) | Spec-driven development: requirements, design, and tasks before any code |
+| [skills-create-spec](https://github.com/torifo/skills-create-spec) | Generates a rich self-contained spec.md covering user stories, architecture, API contracts, and data models |
+
 ---
 
 ## 日本語
@@ -141,3 +158,21 @@ cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 |--------|------|
 | [skills-mypy-fix](https://github.com/torifo/skills-mypy-fix) | mypy/pyrightの型エラーをroot causeで修正。Anyより狭い型を優先 |
 | [skills-react-state-review](https://github.com/torifo/skills-react-state-review) | Reactの状態設計を派生状態・mutationバグ・keyの欠如でレビュー |
+
+**ドキュメント・可視化**
+
+| スキル | 説明 |
+|--------|------|
+| [skills-visual-report](https://github.com/torifo/skills-visual-report) | 図トリアージ必須・レンダラー同梱の1枚もの日本語レポートハウススタイル（PDF-safe） |
+| [skills-graph-figure](https://github.com/torifo/skills-graph-figure) | 知識グラフ図を時間×質の3ティアで生成（フル解析/同梱レンダラー/手書き） |
+| [skills-ja-lint](https://github.com/torifo/skills-ja-lint) | 日本語HTMLリンター — 謎の改行・危険CSS・翻訳調を検出/修正する育成型 |
+| [skills-html-single-page-pdf](https://github.com/torifo/skills-html-single-page-pdf) | ローカルHTMLを1枚もの縦長ベクターPDFへ（printToPDFの罠を回避済み） |
+
+**セッション・仕様**
+
+| スキル | 説明 |
+|--------|------|
+| [skills-context-continuity](https://github.com/torifo/skills-context-continuity) | コンテキストのスナップショット保存・クリア・フック自動復元でセッションを継続 |
+| [skills-sdd](https://github.com/torifo/skills-sdd) | 要件定義・技術設計・タスク分解の3フェーズで仕様駆動開発 |
+| [skills-create-spec](https://github.com/torifo/skills-create-spec) | ユーザーストーリー・アーキテクチャ・API・データモデルを網羅したspec.mdを生成 |
+

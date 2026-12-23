@@ -176,3 +176,8 @@ cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 | [skills-sdd](https://github.com/torifo/skills-sdd) | 要件定義・技術設計・タスク分解の3フェーズで仕様駆動開発 |
 | [skills-create-spec](https://github.com/torifo/skills-create-spec) | ユーザーストーリー・アーキテクチャ・API・データモデルを網羅したspec.mdを生成 |
 
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo

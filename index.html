@@ -854,8 +854,8 @@
           <div class="skill-header">
             <a class="skill-name" href="https://github.com/torifo/skills-context-continuity">skills-context-continuity</a>
           </div>
-          <p class="skill-desc" data-lang="en">Snapshot, clear, and hook-driven auto-restore. Git state goes to a sidecar file for fast snapshots; a cwd-keyed path with hierarchy fallback survives /clear.</p>
-          <p class="skill-desc" data-lang="ja">スナップショット保存・クリア・フック自動復元のセット。git状態はサイドカーへ退避して高速化、cwdキー＋階層フォールバックで /clear を生き延びる。</p>
+          <p class="skill-desc" data-lang="en">Snapshot the session, then /clear or refresh in place with the same session id, and restore automatically. Git state goes to a sidecar file for fast snapshots; a cwd-keyed path with hierarchy fallback survives /clear.</p>
+          <p class="skill-desc" data-lang="ja">スナップショットを保存し、/clear するか session id を保ったまま会話を空にして、続きから自動で復元。git状態はサイドカーへ退避して高速化、cwdキー＋階層フォールバックで /clear を生き延びる。</p>
           <div class="skill-install">
             <code>cp -r context-snapshot-clear context-restore ~/.claude/skills/</code>
             <button class="copy-btn" onclick="copyCode(this, 'cp -r context-snapshot-clear context-restore ~/.claude/skills/')">copy</button>

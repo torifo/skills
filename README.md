@@ -20,6 +20,8 @@ git clone https://github.com/torifo/skills-<name> /tmp/skills-<name>
 cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 ```
 
+`skills-context-continuity` holds several skills, hooks and a mod, so follow [its own README](https://github.com/torifo/skills-context-continuity) instead.
+
 #### Skill Catalog
 
 **Git & Version Control**
@@ -84,7 +86,7 @@ cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 
 | Skill | Description |
 |-------|-------------|
-| [skills-context-continuity](https://github.com/torifo/skills-context-continuity) | Context snapshot, clear, and hook-driven auto-restore for seamless session continuity |
+| [skills-context-continuity](https://github.com/torifo/skills-context-continuity) | Snapshot the session, then `/clear` or refresh in place with the same session id, and restore automatically |
 | [skills-sdd](https://github.com/torifo/skills-sdd) | Spec-driven development: requirements, design, and tasks before any code |
 | [skills-create-spec](https://github.com/torifo/skills-create-spec) | Generates a rich self-contained spec.md covering user stories, architecture, API contracts, and data models |
 
@@ -107,6 +109,8 @@ cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 git clone https://github.com/torifo/skills-<name> /tmp/skills-<name>
 cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 ```
+
+`skills-context-continuity` は、いくつかのスキルとフックと mod をまとめたものなので、[そのリポジトリの README](https://github.com/torifo/skills-context-continuity) の手順で入れます。
 
 #### スキル一覧
 
@@ -172,7 +176,7 @@ cp -r /tmp/skills-<name>/<name> ~/.claude/skills/
 
 | スキル | 説明 |
 |--------|------|
-| [skills-context-continuity](https://github.com/torifo/skills-context-continuity) | コンテキストのスナップショット保存・クリア・フック自動復元でセッションを継続 |
+| [skills-context-continuity](https://github.com/torifo/skills-context-continuity) | スナップショットを保存し、`/clear` するか session id を保ったまま会話を空にして、続きから自動で復元 |
 | [skills-sdd](https://github.com/torifo/skills-sdd) | 要件定義・技術設計・タスク分解の3フェーズで仕様駆動開発 |
 | [skills-create-spec](https://github.com/torifo/skills-create-spec) | ユーザーストーリー・アーキテクチャ・API・データモデルを網羅したspec.mdを生成 |
 

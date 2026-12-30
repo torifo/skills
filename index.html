@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Claude Code Skills</title>
-  <meta name="description" content="Claude Code に足して使う自作スキルの一覧。スキルごとの働きと入れ方を、日本語と英語で載せています。">
+  <title>無料で使える自作スキル集｜Claude Code Skills</title>
+  <meta name="description" content="Git のコミット整理や秘密情報の検査、更新履歴の作成などを Claude Code に足せる自作スキル集です。手順の確認や時間の見積もりもあり、フォルダを写すだけで無料で入ります。日本語と英語に対応。">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -269,7 +269,7 @@
     span[data-lang="ja"] { display: none; }
   </style>
 </head>
-<body>
+<body class="ja">
   <header>
     <a class="logo" href="https://github.com/torifo/skills">
       <div class="logo-icon">S</div>
@@ -279,8 +279,8 @@
       </div>
     </a>
     <div class="lang-toggle">
-      <button class="lang-btn active" onclick="setLang('en')">EN</button>
-      <button class="lang-btn" onclick="setLang('ja')">JA</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+      <button class="lang-btn active" onclick="setLang('ja')">JA</button>
     </div>
   </header>
 
@@ -880,6 +880,7 @@
   <script>
     function setLang(lang) {
       document.body.classList.toggle('ja', lang === 'ja');
+      document.documentElement.lang = lang;
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.textContent === lang.toUpperCase());
       });
@@ -895,7 +896,7 @@
     }
 
     const saved = localStorage.getItem('lang');
-    if (saved === 'ja') setLang('ja');
+    if (saved === 'en') setLang('en');
   </script>
 </body>
 </html>
